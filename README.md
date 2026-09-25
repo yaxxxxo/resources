@@ -1,0 +1,40 @@
+# Resources
+
+A personal, curated list of useful links, tools, and references.
+
+## Contents
+
+- [AI & Machine Learning](#ai--machine-learning)
+- [Engineering & Dev Tools](#engineering--dev-tools)
+- [Design](#design)
+- [Product & Startups](#product--startups)
+- [Learning](#learning)
+- [Misc](#misc)
+
+## How to add a resource
+
+Add one line under the right section, in this format:
+
+```markdown
+- [Name](https://example.com) - One-line description of why it's useful.
+```
+
+Keep each section sorted alphabetically. Add a new section (and a Contents link) if nothing fits.
+
+---
+
+## AI & Machine Learning
+
+- [Anthropic Docs](https://docs.anthropic.com) - Claude API, prompt engineering, and tool-use guides.
+
+## Engineering & Dev Tools
+
+- [GitHub CLI](https://cli.github.com) - Manage repos, PRs, and issues from the terminal.
+
+## Design
+
+## Product & Startups
+
+## Learning
+
+## Misc
