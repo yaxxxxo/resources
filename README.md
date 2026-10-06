@@ -26,6 +26,7 @@ Keep each section sorted alphabetically. Add a new section (and a Contents link)
 ## AI & Machine Learning
 
 - [Anthropic Docs](https://docs.anthropic.com) - Claude API, prompt engineering, and tool-use guides.
+- [Claude for Financial Services](https://github.com/anthropics/financial-services) - Reference agents, skills, and data connectors for investment banking, equity research, private equity, and wealth management workflows.
 
 ## Engineering & Dev Tools
 
