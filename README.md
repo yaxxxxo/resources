@@ -31,6 +31,7 @@ Keep each section sorted alphabetically. Add a new section (and a Contents link)
 ## Engineering & Dev Tools
 
 - [GitHub CLI](https://cli.github.com) - Manage repos, PRs, and issues from the terminal.
+- [pdfcraft](https://github.com/storytold/pdfcraft) - Open-source, clean-room reimplementation of Adobe Acrobat in pure Rust.
 
 ## Design
 
@@ -39,3 +40,4 @@ Keep each section sorted alphabetically. Add a new section (and a Contents link)
 ## Learning
 
 ## Misc
+
