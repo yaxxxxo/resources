@@ -28,6 +28,7 @@ Keep each section sorted alphabetically. Add a new section (and a Contents link)
 - [Anthropic Docs](https://docs.anthropic.com) - Claude API, prompt engineering, and tool-use guides.
 - [CC Switch](https://github.com/farion1231/cc-switch) - Cross-platform desktop app for managing providers, MCP servers, and skills across Claude Code, Codex, OpenCode, and other coding agents.
 - [Claude for Financial Services](https://github.com/anthropics/financial-services) - Reference agents, skills, and data connectors for investment banking, equity research, private equity, and wealth management workflows.
+- [niubigeo](https://github.com/Albert-Weasker/niubigeo) - Open-source GEO tool that reports on brand visibility and competitors in AI-generated answers.
 
 ## Engineering & Dev Tools
 
