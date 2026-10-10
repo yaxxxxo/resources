@@ -29,6 +29,7 @@ Keep each section sorted alphabetically. Add a new section (and a Contents link)
 - [CC Switch](https://github.com/farion1231/cc-switch) - Cross-platform desktop app for managing providers, MCP servers, and skills across Claude Code, Codex, OpenCode, and other coding agents.
 - [Claude for Financial Services](https://github.com/anthropics/financial-services) - Reference agents, skills, and data connectors for investment banking, equity research, private equity, and wealth management workflows.
 - [niubigeo](https://github.com/Albert-Weasker/niubigeo) - Open-source GEO tool that reports on brand visibility and competitors in AI-generated answers.
+- [Open Code Review](https://github.com/alibaba/open-code-review) - Alibaba's code review tool combining deterministic pipelines with an LLM agent for line-level comments, with built-in multi-language rules (NPE, thread-safety, XSS, SQL injection).
 
 ## Engineering & Dev Tools
 
