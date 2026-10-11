@@ -30,6 +30,7 @@ Keep each section sorted alphabetically. Add a new section (and a Contents link)
 - [Claude for Financial Services](https://github.com/anthropics/financial-services) - Reference agents, skills, and data connectors for investment banking, equity research, private equity, and wealth management workflows.
 - [niubigeo](https://github.com/Albert-Weasker/niubigeo) - Open-source GEO tool that reports on brand visibility and competitors in AI-generated answers.
 - [Open Code Review](https://github.com/alibaba/open-code-review) - Alibaba's code review tool combining deterministic pipelines with an LLM agent for line-level comments, with built-in multi-language rules (NPE, thread-safety, XSS, SQL injection).
+- [PPT Master](https://github.com/hugohe3/ppt-master) - AI skill that turns documents or topics into native, editable PowerPoint decks with real shapes, charts, animations, speaker-note narration, and support for your own .pptx templates.
 
 ## Engineering & Dev Tools
 
