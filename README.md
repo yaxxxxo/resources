@@ -37,6 +37,7 @@ Keep each section sorted alphabetically. Add a new section (and a Contents link)
 
 - [fli](https://github.com/punitarani/fli) - Google Flights MCP server, CLI, and Python library that queries the flights API directly instead of scraping.
 - [GitHub CLI](https://cli.github.com) - Manage repos, PRs, and issues from the terminal.
+- [OpenTakeoff](https://github.com/Kentucky-ai/opentakeoff) - Open-source, in-browser PDF takeoff engine for construction and flooring estimating, measuring quantities off building plans via a canvas or 50+ MCP tools an AI agent can drive.
 - [pdfcraft](https://github.com/storytold/pdfcraft) - Open-source, clean-room reimplementation of Adobe Acrobat in pure Rust.
 
 ## Design
