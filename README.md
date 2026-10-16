@@ -44,6 +44,8 @@ Keep each section sorted alphabetically. Add a new section (and a Contents link)
 
 ## Design
 
+- [Taste Skill](https://github.com/Leonxlnx/taste-skill) - Agent Skills that give coding agents an art direction, real reference images, and a browser check of their own output, so generated frontends don't look like generic AI landing pages.
+
 ## Product & Startups
 
 ## Learning
