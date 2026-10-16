@@ -32,6 +32,7 @@ Keep each section sorted alphabetically. Add a new section (and a Contents link)
 - [Open Code Review](https://github.com/alibaba/open-code-review) - Alibaba's code review tool combining deterministic pipelines with an LLM agent for line-level comments, with built-in multi-language rules (NPE, thread-safety, XSS, SQL injection).
 - [OpenMontage](https://github.com/calesthio/OpenMontage) - Open-source agentic video production system that turns an AI coding assistant into a video studio, with 12 production pipelines and 100+ tools spanning image generation, text-to-speech, FFmpeg, and Remotion.
 - [PPT Master](https://github.com/hugohe3/ppt-master) - AI skill that turns documents or topics into native, editable PowerPoint decks with real shapes, charts, animations, speaker-note narration, and support for your own .pptx templates.
+- [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) - K-Dense's library of 177 Agent Skills plus 100+ scientific databases for biology, chemistry, medicine, drug discovery, and more, usable from Claude Code, Codex, Cursor, and other Agent Skills hosts.
 
 ## Engineering & Dev Tools
 
