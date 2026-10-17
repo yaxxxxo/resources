@@ -27,9 +27,9 @@ Keep each section sorted alphabetically. Add a new section (and a Contents link)
 
 - [AI Job Search](https://github.com/MadsLorentzen/ai-job-search) - Fork-and-own job application framework built on Claude Code that evaluates postings, tailors LaTeX CVs and cover letters with a drafter-reviewer loop, and preps interviews.
 - [Anthropic Docs](https://docs.anthropic.com) - Claude API, prompt engineering, and tool-use guides.
-- [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) - Open-source agent harness from DeepSeek with an everything-is-a-plugin architecture (developer preview).
 - [CC Switch](https://github.com/farion1231/cc-switch) - Cross-platform desktop app for managing providers, MCP servers, and skills across Claude Code, Codex, OpenCode, and other coding agents.
 - [Claude for Financial Services](https://github.com/anthropics/financial-services) - Reference agents, skills, and data connectors for investment banking, equity research, private equity, and wealth management workflows.
+- [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) - Open-source agent harness from DeepSeek with an everything-is-a-plugin architecture (developer preview).
 - [niubigeo](https://github.com/Albert-Weasker/niubigeo) - Open-source GEO tool that reports on brand visibility and competitors in AI-generated answers.
 - [Open Code Review](https://github.com/alibaba/open-code-review) - Alibaba's code review tool combining deterministic pipelines with an LLM agent for line-level comments, with built-in multi-language rules (NPE, thread-safety, XSS, SQL injection).
 - [OpenMontage](https://github.com/calesthio/OpenMontage) - Open-source agentic video production system that turns an AI coding assistant into a video studio, with 12 production pipelines and 100+ tools spanning image generation, text-to-speech, FFmpeg, and Remotion.
