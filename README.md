@@ -54,4 +54,6 @@ Keep each section sorted alphabetically. Add a new section (and a Contents link)
 
 ## Misc
 
+- [MacNativeGames](https://github.com/ly05010419/MacNativeGames) - Runs Zelda: Tears of the Kingdom natively on Apple silicon Macs, iPhones, and iPads (not an emulator): the game's ARM64 code runs directly, a small host answers Switch system calls, and NVN graphics are rebuilt on Metal. Bring your own game dump and keys.
+
 
