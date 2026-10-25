@@ -48,6 +48,7 @@ Keep each section sorted alphabetically. Add a new section (and a Contents link)
 
 ## Design
 
+- [Impeccable](https://github.com/pbakaus/impeccable) - Agent skill with 24 design commands (critique, audit, polish, harden, and more) that steer coding agents away from generic AI styling, plus a no-LLM CLI and browser extension with 62 rules that flag common AI design tells.
 - [Taste Skill](https://github.com/Leonxlnx/taste-skill) - Agent Skills that give coding agents an art direction, real reference images, and a browser check of their own output, so generated frontends don't look like generic AI landing pages.
 
 ## Product & Startups
