@@ -53,6 +53,8 @@ Keep each section sorted alphabetically. Add a new section (and a Contents link)
 
 ## Product & Startups
 
+- [Franco](https://github.com/GortexAI/franco) - Open-source outbound sales agent that runs locally on your Claude Code or Codex subscription: finds prospects, drafts sourced cold email sequences, sends from your mailbox, and handles replies, with human approval of every email by default.
+
 ## Learning
 
 ## Misc
