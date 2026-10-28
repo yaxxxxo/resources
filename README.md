@@ -44,6 +44,7 @@ Keep each section sorted alphabetically. Add a new section (and a Contents link)
 - [PPT Master](https://github.com/hugohe3/ppt-master) - AI skill that turns documents or topics into native, editable PowerPoint decks with real shapes, charts, animations, speaker-note narration, and support for your own .pptx templates.
 - [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) - K-Dense's library of 177 Agent Skills plus 100+ scientific databases for biology, chemistry, medicine, drug discovery, and more, usable from Claude Code, Codex, Cursor, and other Agent Skills hosts.
 - [Security Audit Skill](https://github.com/cloudflare/security-audit-skill) - Cloudflare's coding-agent skill that runs a six-phase, sub-agent-driven security audit (recon, coverage-led hunting, adversarial validation, independent re-verification) and emits machine-readable, schema-checked findings. Repeat runs are additive; wants an OS sandbox to execute target code.
+- [ub-mode](https://github.com/unclebob/ub-mode) - Uncle Bob's single-file agent skill (`/ub-mode`) that makes coding agents work in a disciplined way: first make it work (TDD, domain modeling, subtract before you add), then make it right with deterministic gates from his companion tools (CRAP score < 10 via crapper, duplication < 0.8 via dryer, mutation testing via mutator), in small ordered commits. Loosely based on poteto-mode. No license file.
 
 ## Engineering & Dev Tools
 
