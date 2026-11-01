@@ -73,6 +73,7 @@ Keep each section sorted alphabetically. Add a new section (and a Contents link)
 
 ## Misc
 
+- [Git for Global Law](https://github.com/lexifina/global-law) - The law of many countries as one git history, where each country's law is a submodule and every commit is one law taking effect, so you can see what a provision said on any date and which law wrote each word. Coverage varies a lot by country (some full statute books, some only samples). Comes with a CLI (`law.py show/blame/words/diff`) and a local, read-only MCP server so Claude can check citations and look up what the law said on a given date. CC0, but each country's law text keeps its own repo's terms.
 - [MacNativeGames](https://github.com/ly05010419/MacNativeGames) - Runs Zelda: Tears of the Kingdom natively on Apple silicon Macs, iPhones, and iPads (not an emulator): the game's ARM64 code runs directly, a small host answers Switch system calls, and NVN graphics are rebuilt on Metal. Bring your own game dump and keys.
 
 
