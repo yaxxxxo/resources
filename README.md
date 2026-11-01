@@ -72,6 +72,7 @@ Keep each section sorted alphabetically. Add a new section (and a Contents link)
 ## Product & Startups
 
 - [Franco](https://github.com/GortexAI/franco) - Open-source outbound sales agent that runs locally on your Claude Code or Codex subscription: finds prospects, drafts sourced cold email sequences, sends from your mailbox, and handles replies, with human approval of every email by default.
+- [Marketing Skills](https://github.com/coreyhaines31/marketingskills) - Corey Haines' library of 50+ marketing Agent Skills for Claude Code, Codex, Cursor, and other Agent Skills hosts, covering CRO, copywriting, SEO and AI search, paid ads, A/B testing, analytics, email, pricing, launches, and sales/GTM. A shared `product-marketing` skill holds your product, audience, and positioning so every other skill reads it first, and a tools registry adds integration guides and zero-dependency CLIs for GA4, Stripe, HubSpot, Google Ads, and more. Install with `npx skills add coreyhaines31/marketingskills` or as a Claude Code plugin. Some tool integrations are paid partner listings (disclosed). MIT.
 
 ## Learning
 
