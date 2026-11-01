@@ -65,6 +65,7 @@ Keep each section sorted alphabetically. Add a new section (and a Contents link)
 
 - [Impeccable](https://github.com/pbakaus/impeccable) - Agent skill with 24 design commands (critique, audit, polish, harden, and more) that steer coding agents away from generic AI styling, plus a no-LLM CLI and browser extension with 62 rules that flag common AI design tells.
 - [Taste Skill](https://github.com/Leonxlnx/taste-skill) - Agent Skills that give coding agents an art direction, real reference images, and a browser check of their own output, so generated frontends don't look like generic AI landing pages.
+- [unslop](https://github.com/heydamir/unslop) - Claude Code and Codex skill (`/unslop`) that turns vibecoded, AI-looking UI into a designed interface: it audits the slop (purple gradients, glows, emoji labels, shouty copy, uneven spacing), proposes a direction drawn from your product before editing, then fixes the screen pass by pass (spacing, color, icons, copy, type, layout, details, visuals, motion). Works in any stack or on a live site from a URL, and can render a short before-and-after video (needs Playwright and ffmpeg). CC BY 4.0.
 
 ## Product & Startups
 
