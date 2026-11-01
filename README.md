@@ -25,6 +25,7 @@ Keep each section sorted alphabetically. Add a new section (and a Contents link)
 
 ## AI & Machine Learning
 
+- [agent-desktop](https://github.com/vercel-labs/agent-desktop) - Vercel Labs' Rust CLI and C library that gives any AI agent computer use on macOS, Windows, and Linux by reading apps through the OS accessibility tree instead of guessing from screenshots. A snapshot returns JSON with a ref for every element; the agent acts on a ref (click, type, select, scroll, and 50+ more commands) and snapshots again to check. Runs headless by default (no pointer movement or focus stealing), and errors say whether a retry is safe. Install with `npm install -g agent-desktop` and add the skill with `npx skills add`. Snapshots can contain private desktop content. Apache-2.0.
 - [AI Job Search](https://github.com/MadsLorentzen/ai-job-search) - Fork-and-own job application framework built on Claude Code that evaluates postings, tailors LaTeX CVs and cover letters with a drafter-reviewer loop, and preps interviews.
 - [Anthropic Docs](https://docs.anthropic.com) - Claude API, prompt engineering, and tool-use guides.
 - [CC Switch](https://github.com/farion1231/cc-switch) - Cross-platform desktop app for managing providers, MCP servers, and skills across Claude Code, Codex, OpenCode, and other coding agents.
