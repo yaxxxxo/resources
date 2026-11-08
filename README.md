@@ -63,6 +63,7 @@ Keep each section sorted alphabetically. Add a new section (and a Contents link)
 - [OpenTakeoff](https://github.com/Kentucky-ai/opentakeoff) - Open-source, in-browser PDF takeoff engine for construction and flooring estimating, measuring quantities off building plans via a canvas or 50+ MCP tools an AI agent can drive.
 - [pdfcraft](https://github.com/storytold/pdfcraft) - Open-source, clean-room reimplementation of Adobe Acrobat in pure Rust.
 - [Sandbox Runtime](https://github.com/anthropics/sandbox-runtime) - Anthropic's `srt` CLI and library (the layer behind Claude Code's sandbox) that restricts any process's filesystem and network access at the OS level without a container, via Seatbelt on macOS and bubblewrap plus filtering proxies on Linux. Handy for sandboxing MCP servers.
+- [Sherlock](https://github.com/sherlock-project/sherlock) - OSINT CLI that checks whether a username exists on 400+ social networks and sites, saving the profile URLs it finds to a text file per username (CSV and XLSX output optional). Search several usernames at once, limit to chosen sites, or route through a proxy or Tor. Install with `pipx install sherlock-project` or run the `sherlock/sherlock` Docker image. MIT.
 - [XERJ](https://github.com/xerj-org/xerj) - Local-first search engine and MCP server (single Rust binary) that indexes code, docs, logs, JSONL/CSV, and PDFs for keyword, vector, hybrid, and symbol-aware code search, so agents can query files instead of reading them whole. Elasticsearch-compatible API.
 
 ## Design
