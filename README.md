@@ -58,6 +58,7 @@ Keep each section sorted alphabetically. Add a new section (and a Contents link)
 
 ## Engineering & Dev Tools
 
+- [AWS Emulator](https://github.com/aws/aws-emulator) - AWS's official local emulator of the AWS APIs (Rust), so you can test code without an AWS account or calls to AWS, on your machine or in CI. Server mode serves one HTTPS endpoint (`127.0.0.1:9297`) you point the AWS CLI or any SDK at via environment variables (Linux packages, or Docker on Windows/macOS); embedded mode runs an isolated in-process instance per Rust test. Per-service fidelity scores ship with each release, and known gaps are tracked in the repo. Also has an agent skill (`aws agent-toolkit add-skill --skill-name aws-emulator`). Not for production or security testing; telemetry is on by default (`--telemetry off` to disable); building from source needs 100+ GB of disk. No PRs accepted. CC0-1.0 (vendor code Apache-2.0).
 - [fli](https://github.com/punitarani/fli) - Google Flights MCP server, CLI, and Python library that queries the flights API directly instead of scraping.
 - [GitHub CLI](https://cli.github.com) - Manage repos, PRs, and issues from the terminal.
 - [Graphify](https://github.com/Graphify-Labs/graphify) - Turns a codebase plus its docs, schemas, configs, and PDFs into a queryable knowledge graph via local deterministic tree-sitter parsing (no vector store, every edge labeled extracted or inferred), exposed as a /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI.
